@@ -5,7 +5,7 @@ const generateBtn = document.getElementById('generateBtn');
 const loading = document.getElementById('loading');
 const results = document.getElementById('results');
 const copyButtons = document.querySelectorAll('.copy-btn');
-const API_URL = 'RENDER_URL_PLACEHOLDER/generate';
+const API_URL = 'https://web-production-f7169.up.railway.app/generate';
 
 // Validation
 function validateForm() {
