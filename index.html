@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مولد منشورات التواصل الاجتماعي</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>مولد منشورات التواصل الاجتماعي</h1>
+        
+        <div class="form-section">
+            <div class="form-group">
+                <label for="product">اسم المنتج</label>
+                <input type="text" id="product" placeholder="أدخل اسم المنتج">
+            </div>
+            
+            <div class="form-group">
+                <label for="platform">المنصة</label>
+                <select id="platform">
+                    <option value="">اختر المنصة</option>
+                    <option value="facebook">Facebook</option>
+                    <option value="instagram">Instagram</option>
+                    <option value="tiktok">TikTok</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="tone">النبرة</label>
+                <select id="tone">
+                    <option value="">اختر النبرة</option>
+                    <option value="formal">رسمي</option>
+                    <option value="comedy">كوميدي</option>
+                    <option value="persuasive">مقنع</option>
+                </select>
+            </div>
+            
+            <button id="generateBtn" class="btn-primary">توليد المنشورات</button>
+        </div>
+        
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>جاري التوليد...</p>
+        </div>
+        
+        <div id="results" class="results hidden">
+            <div class="result-card">
+                <div class="card-header">
+                    <span>المنشور 1</span>
+                    <button class="copy-btn" data-index="0">نسخ</button>
+                </div>
+                <div class="card-content" id="post0"></div>
+            </div>
+            
+            <div class="result-card">
+                <div class="card-header">
+                    <span>المنشور 2</span>
+                    <button class="copy-btn" data-index="1">نسخ</button>
+                </div>
+                <div class="card-content" id="post1"></div>
+            </div>
+            
+            <div class="result-card">
+                <div class="card-header">
+                    <span>المنشور 3</span>
+                    <button class="copy-btn" data-index="2">نسخ</button>
+                </div>
+                <div class="card-content" id="post2"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
