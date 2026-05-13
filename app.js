@@ -46,17 +46,11 @@ async function generatePosts() {
     results.classList.add('hidden');
     generateBtn.disabled = true;
     
-    try {API_URL
-        const response = await fetch('/generate', {
+    try {
+        const response = await fetch(API_URL, {
             method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-            },
-            body: JSON.stringify({
-                product: product,
-                platform: platform,
-                tone: tone
-            })
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ product, platform, tone })
         });
         
         if (!response.ok) {
